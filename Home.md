@@ -21,5 +21,11 @@ Selection of a "plot dimension" (8) in the data address panel allows for quick i
 ## Inter-object communication
 Being derived from a handle class, each arrayShow instance can be controlled directly from the Matlab workspace. Besides possible access from within user-defined functions this enables arrayShow objects to "communicate" with each other. Most UI controls therefore include a "send" button which allows for copying object properties such as orientation, windowing, colormap, cursor position, or ROIs (11) to other arrayShow windows. A dedicated arrayShow browser (12) helps keeping track of the open windows and provides multi-object commands such as batch export, the creation of difference maps, etc.
 
-##Quick access to Matlab functions
+## Quick access to Matlab functions
 To speed up workflow, keyboard shortcuts are assigned to frequently-used functions as fft, fftshift, etc. Other tools as surf, rot90, or impixelregion are made accessible from the menu bar (13).
+
+## Additional Links
+[PowerPoint introduction](http://www.biomednmr.mpg.de/images/files/tsumpf/arrayShow_ISMRM2013.pptx) (ePoster 3719, ISMRM 2013). 
+
+### Citable abstract
+T.J. Sumpf and M. Untenberger, "arrayShow: a guide to an open source Matlab tool for complex MRI data analysis," Proc. Int. Soc. Mag. Reson. Med., vol. 21, p. 3719, 2013. [[pdf]](http://www.biomednmr.mpg.de/images/files/tsumpf/3719.pdf)
