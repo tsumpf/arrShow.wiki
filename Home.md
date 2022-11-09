@@ -6,7 +6,7 @@ The arrayShow tool is a Matlab image viewer which has been designed for the eval
 The data of an MRI scan often comprises various frames which may represent different slices, echoes, encodings etc. of the same object. Within the Matlab environment, such data can be conveniently stored in a multidimensional complex matrix. However, most imaging functions are restricted to two-dimensional matrices and cannot deal with complex data. The arrayShow tool has been designed specifically to overcome these limitations. It therewith offers practical solutions to some common MRI data visualization problems in Matlab.
 
 ### Figure 1 
-![Figure 1](http://www.biomednmr.mpg.de/images/files/tsumpf/Graphic1.png)
+![Figure 1](https://user-images.githubusercontent.com/10452841/200927821-eb02c86c-53ec-4777-9c3f-90d7fa76cf5b.png)
  
 ## Core functionality
 Figure 1 illustrates an example of the arrayShow user interface (UI) for a Fourier reconstruction of an MRI scan with 25 echoes, 10 slices, a 4-element receiver coil and a base resolution of 160 x 160 data points. The main control panels (1-6) offer quick access to different image orientations and frames (1), informations about the data origin (2), windowing (3), statistics (4), the selected complex part (5), and the cursor position (6). The core of the tool is written in object oriented Matlab language with every panel representing a different class.
@@ -25,7 +25,7 @@ Being derived from a handle class, each arrayShow instance can be controlled dir
 To speed up workflow, keyboard shortcuts are assigned to frequently-used functions as fft, fftshift, etc. Other tools as surf, rot90, or impixelregion are made accessible from the menu bar (13).
 
 ## Additional Links
-[PowerPoint introduction](http://www.biomednmr.mpg.de/images/files/tsumpf/arrayShow_ISMRM2013.pptx) (ePoster 3719, ISMRM 2013). 
+[PowerPoint introduction](https://github.com/tsumpf/arrShow/files/9974697/arrayShow_ISMRM2013.pptx) (ePoster 3719, ISMRM 2013). 
 
 ### Citable abstract
-T.J. Sumpf and M. Untenberger, "arrayShow: a guide to an open source Matlab tool for complex MRI data analysis," Proc. Int. Soc. Mag. Reson. Med., vol. 21, p. 3719, 2013. [[pdf]](http://www.biomednmr.mpg.de/images/files/tsumpf/3719.pdf)
+T.J. Sumpf and M. Untenberger, "arrayShow: a guide to an open source Matlab tool for complex MRI data analysis," Proc. Int. Soc. Mag. Reson. Med., vol. 21, p. 3719, 2013. [pdf](https://github.com/tsumpf/arrShow/files/9974686/3719.pdf)
